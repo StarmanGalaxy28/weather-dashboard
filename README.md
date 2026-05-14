@@ -1,1 +1,2 @@
 # weather-dashboard
+:wq
